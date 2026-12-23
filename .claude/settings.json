@@ -9,5 +9,9 @@
   },
   "enabledPlugins": {
     "ponytail@ponytail": true
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bash \"$HOME/.claude/ponytail-statusline.sh\""
   }
 }
